@@ -1,42 +1,162 @@
-# Java String Basics & LeetCode Practice
+# Java, DSA & AI Learning Hub 🚀
 
-A beginner-friendly collection of Java String notes and LeetCode practice problems.
+A beginner-friendly learning repository containing Java programming concepts, Data Structures and Algorithms (DSA), LeetCode practice solutions, and AI prompts for building real-world projects using AI tools.
 
-## Repository structure
+This repository is created to document my learning journey, improve problem-solving skills, and explore how AI can help in software development.
+
+## 📂 Repository Structure
 
 ```text
-java-string-practice/
+java-dsa-ai-learning/
+│
 ├── README.md
-├── notes/
-│   └── java-string-basics.md
-└── solutions/
-    ├── 0771-Jewels-and-Stones.java
-    ├── 2678-Number-of-Senior-Citizens.java
-    ├── 0520-Detect-Capital.java
-    └── 3019-Number-of-Changing-Keys.java
+│
+├── java-concepts/
+│   ├── java-basics.docx
+│   ├── oops-concepts.docx
+│   ├── java-strings.docx
+│   ├── arrays.docx
+│   ├── collections-framework.docx
+│   └── exception-handling.docx
+│
+├── dsa/
+│   ├── sorting/
+│   ├── searching/
+│   ├── arrays/
+│   ├── strings/
+│   ├── linked-list/
+│   ├── stack-and-queue/
+│   ├── trees/
+│   └── recursion/
+│
+├── leetcode/
+│   ├── easy/
+│   ├── medium/
+│   └── hard/
+│
+├── ai-prompts/
+│   ├── project-development-prompts.docx
+│   ├── website-development-prompts.docx
+│   ├── debugging-prompts.docx
+│   └── learning-prompts.docx
+│
+└── ai-tools/
+    ├── project-building-tools.md
+    ├── coding-assistants.md
+    └── useful-ai-resources.md
 ```
 
-## LeetCode problems
+## 📚 What's Inside?
 
-| Problem | Topic | Main idea |
-|---|---|---|
-| [771. Jewels and Stones](https://leetcode.com/problems/jewels-and-stones/) | Strings | Check whether each stone is a jewel |
-| [2678. Number of Senior Citizens](https://leetcode.com/problems/number-of-senior-citizens/) | Strings, Arrays | Extract and check each passenger's age |
-| [520. Detect Capital](https://leetcode.com/problems/detect-capital/) | Strings | Check the allowed uppercase/lowercase patterns |
-| [3019. Number of Changing Keys](https://leetcode.com/problems/number-of-changing-keys/) | Strings | Count changes between consecutive keys, ignoring case |
+### 1. Java Programming Concepts
 
-## How to use
+Java learning materials covering fundamental and advanced concepts.
 
-1. Open a solution file.
-2. Copy its code into LeetCode (the class name is `Solution`).
-3. Select Java as the programming language.
-4. Run the examples and submit.
+- Java Basics
+- Data Types and Variables
+- Conditional Statements and Loops
+- Arrays and Strings
+- Object-Oriented Programming (OOP)
+- Inheritance and Polymorphism
+- Encapsulation and Abstraction
+- Exception Handling
+- Collections Framework
+- File Handling
 
-These are LeetCode-style solution files, so each file contains a `Solution` class rather than a standalone `main` method.
+### 2. Data Structures and Algorithms (DSA)
 
-## Upload to GitHub
+DSA concepts, implementations, and problem-solving techniques using Java.
 
-1. Create a new repository on GitHub.
-2. Give it a name such as `java-string-practice`.
-3. Upload the files and folders from this project, or upload the ZIP after extracting it.
-4. Add a short repository description, such as: `Beginner-friendly Java String notes and LeetCode solutions.`
+| Topic | Concepts |
+|---|---|
+| Arrays | Traversal, insertion, deletion |
+| Strings | String manipulation, searching |
+| Sorting | Bubble, Selection, Insertion, Merge, Quick Sort |
+| Searching | Linear Search, Binary Search |
+| Linked List | Singly and Doubly Linked List |
+| Stack | Stack operations and applications |
+| Queue | Queue and Circular Queue |
+| Trees | Binary Trees and BST |
+| Recursion | Recursive problem solving |
+
+### 3. LeetCode Practice
+
+Solutions to coding problems with Java implementations.
+
+- Easy
+- Medium
+- Hard
+
+Each solution aims to include:
+- Problem link
+- Java solution
+- Explanation
+- Example walkthrough
+- Time complexity
+- Space complexity
+
+### 4. AI Prompts for Project Development 🤖
+
+A collection of useful AI prompts to help create projects using AI tools.
+
+Topics include:
+
+- Full-stack web development
+- Frontend and backend development
+- Database design
+- UI/UX design
+- Project planning
+- Code generation
+- Debugging and error fixing
+- API integration
+- Project documentation
+
+### 5. AI Tools and Resources
+
+Useful AI tools for learning, coding, and building projects.
+
+Examples:
+
+| AI Tool | Purpose |
+|---|---|
+| ChatGPT | Learning, coding, debugging, project planning |
+| GitHub Copilot | AI-assisted coding |
+| Cursor | AI-powered code editor |
+| Replit | Online coding and app development |
+| Bolt | AI-powered web application development |
+| Lovable | AI-powered application development |
+| v0 | UI generation and frontend development |
+
+## 🛠️ Technologies
+
+- Java
+- Data Structures and Algorithms
+- Git and GitHub
+- HTML, CSS, JavaScript
+- AI-powered development tools
+
+## 🎯 Repository Goals
+
+1. Build strong Java programming fundamentals.
+2. Practice DSA and improve problem-solving skills.
+3. Solve LeetCode problems regularly.
+4. Maintain organized programming notes.
+5. Learn to use AI tools effectively.
+6. Build real-world projects with AI assistance.
+
+## 🚀 How to Use This Repository
+
+1. Browse the Java concept documents.
+2. Practice DSA topics using Java.
+3. Open LeetCode solutions and understand the logic.
+4. Explore AI prompts for project development.
+5. Try different AI tools and build your own projects.
+
+## 📈 Learning Journey
+
+This repository will be updated regularly as I learn new Java concepts, solve coding problems, explore AI tools, and build projects.
+
+**Learning, Practicing, Building, and Growing! 💻**
+
+---
+⭐ If you find this repository useful, feel free to explore and share it.
